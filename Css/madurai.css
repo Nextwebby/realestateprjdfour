@@ -1,0 +1,12 @@
+.city .row {
+    height: 70vh;
+}
+
+.city img {
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.city .col-lg-9 img {
+  height: 100%;
+}

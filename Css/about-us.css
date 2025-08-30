@@ -1,0 +1,36 @@
+.about-us-heading {
+    background-image: url('/Images/about-us-bg.jpg');
+    background-position: center;
+    background-size: cover;
+    margin-top: 10vh;
+    height: 20vh;
+    width: 100%;
+    z-index: -1;
+}
+
+.bg-text {
+    position: absolute;
+    top: 16%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 3rem;
+    font-weight: bolder;
+    color: transparent;
+    -webkit-text-stroke: 1px rgba(128, 128, 128, 0.726);
+    text-transform: uppercase;
+    z-index: 0;
+    pointer-events: none;
+    white-space: nowrap;
+    padding-top: 15%;
+    font-family: "Playfair Display", monospace !important;
+  }
+
+
+  @media (min-width: 768px) {
+    .bg-text {
+        top: 20%;
+        left: 50%;
+        padding-top: 5%;
+        font-size: 5rem;
+    }
+  }

@@ -1,0 +1,43 @@
+.property {
+    font-size: .8rem;
+}
+
+.card {
+    overflow: hidden;
+    transition: all .5s;
+}
+
+.card-body {
+    margin-top: 0;
+    transition: all .5s;
+}
+
+.card:hover {
+    background-color: #F7B500;
+}
+
+.card:hover i {
+    color: black;
+}
+
+.card:hover .card-body {
+    color: black;
+    margin-top: 2%;
+}
+
+.card:hover .card-body .text-secondary {
+    color: black !important;
+}
+
+img:hover {
+    transform: scale(1.1);
+    transition: all .5s;
+}
+
+.res-ul .active {
+    border-bottom: 5px solid #F7B500;
+}
+
+.text-bg-danger {
+    background-color: #F7B500 !important;
+}
